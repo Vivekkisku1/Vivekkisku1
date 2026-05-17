@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hey, I'm Vivek Kumar Kisku 👋
 
-<!--
-**Vivekkisku1/Vivekkisku1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build AI infrastructure and developer tools from India.
 
-Here are some ideas to get you started:
+Currently focused on:
+- 🖥️ **GPU-as-a-Service** — affordable cloud compute for AI workloads
+- ⚡ **AI Inference APIs** — low-latency model serving for developers
+- 🤖 **AI-powered SaaS** — ERP, inventory automation, and orchestration tools
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Stack
+Python · TypeScript · FastAPI · Next.js · PostgreSQL · Docker · Supabase
+
+## 🌍 Based in India | Building for the world
+
+📬 vivekrapaz@gmail.com
